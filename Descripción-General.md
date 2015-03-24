@@ -1,4 +1,4 @@
-El presente proyecto presenta la implementacion de un prototipo de un juego, cuyo objetivo es dirigir a un submarino a través de una caverna submarina evitando los obstáculos, aunque el juego no esta terminado y no cuenta con un final, se ha implementado los siguientes elementos.
+El presente proyecto presenta la implementacion de un prototipo de un juego, cuyo objetivo es dirigir a un submarino a través de una caverna submarina evitando los obstáculos, aunque el juego no esta terminado, se ha implementado los siguientes elementos.
 * Detección de colisiones usando Box2D
 * Comportamiento de los enemigos así como sus ciclos de movimientos
 * Animación de personajes usando Spriter(BrashMonkey)
